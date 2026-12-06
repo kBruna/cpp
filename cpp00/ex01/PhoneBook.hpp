@@ -2,22 +2,22 @@
 # define PHONEBOOK_HPP
 
 # include "Contact.hpp"
-# include <string>
-# include <iostream>
-# include <cctype>
-# include <iomanip>
 
 class PhoneBook
 {
 	private:
 		Contact _contact[8];
-		int		index;
+		int		_index;
+		int		_total;
 	public:
 		PhoneBook();
 		~PhoneBook();
 		int			getIndex();
+		int			getTotal();
 		void		addContact(Contact contact);
-		void		printContact(int index);
+		void		printContact(Contact contact);
+		void		printContactSearch(int index);
+		int		printContactIndex(int index);
 		std::string	formatString(std::string);
 };
 
