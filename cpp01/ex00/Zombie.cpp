@@ -6,7 +6,7 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 21:29:15 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/10 02:04:38 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/10 20:21:42 by buehara          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,10 @@
 #include <iostream>
 
 //Create
-Zombie::Zombie(std::string name): _name(name) {}
+Zombie::Zombie(std::string name): _name(name)
+{
+	std::cout << this->_name << " rises!" << std::endl;
+}
 
 
 // Destructor
