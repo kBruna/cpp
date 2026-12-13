@@ -7,6 +7,8 @@ SRCS		= main.cpp
 OBJ_DIR		= obj
 OBJS		= $(addprefix $(OBJ_DIR)/, $(SRCS:.cpp=.o))
 
+
+
 all: $(NAME)
 
 $(NAME): $(OBJS)
