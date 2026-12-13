@@ -6,7 +6,7 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 21:44:10 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/12 02:09:21 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/13 12:10:24 by buehara          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,10 +24,6 @@ class Weapon
 		// Create
 		Weapon();
 		Weapon(std::string type);
-
-		// Copy
-		Weapon(const Weapon& weapon);
-		Weapon &operator=(const Weapon& weapon);
 
 		// Set
 		void	setType(std::string type);
