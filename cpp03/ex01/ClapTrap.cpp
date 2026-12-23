@@ -116,7 +116,7 @@ void	ClapTrap::attack( const std::string& attack )
 
 void	ClapTrap::takeDamage( unsigned int amount )
 {
-	int	health;
+	int	health = 0;
 
 	health = this->getHitPoints();
 	if (health)
@@ -144,27 +144,17 @@ void	ClapTrap::beRepaired( unsigned int amount )
 	int	health;
 	int	energy;
 	
-	health = this->getHitPoints();
 	energy = this->getEnergyPoints();
-	if (health <= 10 && energy > 0)
+	if (energy > 0)
 	{
+		health = this->getHitPoints();
 		health += amount;
-		if (health < 10)
-		{
-			std::cout << this->getName() << " recovered " << amount
-				<< " of life and now has " << health << " of health!" << std::endl;
-			this->setHitPoints(health);
-		}
-		else
-		{
-			std::cout << this->getName() << "'s life is full!" << std::endl;
-			this->setHitPoints(10);
-		}
+		std::cout << this->getName() << " recovered " << amount
+			<< " of life and now has " << health << " of health!" << std::endl;
+		this->setHitPoints(health);
 		this->setEnergyPoints(energy - 1);
 		std::cout << "Energy level: " << this->getEnergyPoints() << std::endl;
 	}
-	else if (health == 10)
-		std::cout << this->getName() << "'s life is already full!" << std::endl;
 	else
 		std::cout << this->getName() << "'s energy is empty!" << std::endl;
 }
