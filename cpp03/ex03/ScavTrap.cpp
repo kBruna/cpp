@@ -6,7 +6,7 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:39:11 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/20 22:05:49 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/27 21:25:38 by kaoriuehara      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 ScavTrap::ScavTrap( void ) : ClapTrap()
 {
-	this->setName("ScavTrap");
-	this->setHitPoints(100);
-	this->setEnergyPoints(50);
-	this->setAttackDamage(20);
+	this->_name = "ScavTrap";
+	this->_hitPoints = 100;
+	this->_energyPoints = 50;
+	this->_attackDamage = 20;
 	std::cout << this->getName() << " - ScavTrap's constructor called." << std::endl;
 }
 
 ScavTrap::ScavTrap( std::string name ) : ClapTrap(name)
 {
-	this->setHitPoints(100);
-	this->setEnergyPoints(50);
-	this->setAttackDamage(20);
+	this->_hitPoints = 100;
+	this->_energyPoints = 50;
+	this->_attackDamage = 20;
 	std::cout << this->getName() << " - ScavTrap's constructor called." << std::endl;
 }
 

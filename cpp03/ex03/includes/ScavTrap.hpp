@@ -6,7 +6,7 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 20:42:30 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/20 21:55:21 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/28 00:47:17 by kaoriuehara      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 # include <string>
 # include <iostream>
 
-class ScavTrap: public ClapTrap
+class ScavTrap: virtual public ClapTrap
 {
 	public:
 		//Canonical
@@ -27,7 +27,7 @@ class ScavTrap: public ClapTrap
 		ScavTrap	&operator=( const ScavTrap &other );
 		~ScavTrap();
 
-		void	attack( const std::string &target );
+		virtual void	attack( const std::string &target );
 
 		void	guardGate( void );
 };

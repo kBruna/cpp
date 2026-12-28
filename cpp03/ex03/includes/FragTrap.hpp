@@ -6,18 +6,18 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 20:42:30 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/20 21:55:21 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/27 20:46:47 by kaoriuehara      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef SCAVTRAP_HPP
-# define SCAVTRAP_HPP
+#ifndef FRAGTRAP_HPP
+# define FRAGTRAP_HPP
 
 # include "ClapTrap.hpp"
 # include <string>
 # include <iostream>
 
-class FragTrap: public ClapTrap
+class FragTrap: virtual public ClapTrap
 {
 	public:
 		//Canonical

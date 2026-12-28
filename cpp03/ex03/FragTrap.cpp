@@ -6,7 +6,7 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:39:11 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/20 22:05:49 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/27 21:26:49 by kaoriuehara      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 FragTrap::FragTrap( void ) : ClapTrap()
 {
-	this->setName("FragTrap");
-	this->setHitPoints(100);
-	this->setEnergyPoints(100);
-	this->setAttackDamage(30);
+	this->_name = "FragTrap";
+	this->_hitPoints = 100;
+	this->_energyPoints = 100;
+	this->_attackDamage = 30;
 	std::cout << this->getName() << " - The FragTrap's constructor called." << std::endl;
 }
 
 FragTrap::FragTrap( std::string name ) : ClapTrap(name)
 {
-	this->setHitPoints(100);
-	this->setEnergyPoints(100);
-	this->setAttackDamage(30);
+	this->_hitPoints = 100;
+	this->_energyPoints = 100;
+	this->_attackDamage = 30;
 	std::cout << this->getName() << " - The FragTrap's constructor called." << std::endl;
 }
 

@@ -1,11 +1,12 @@
-NAME		= FragTrap
+NAME		= DiamondTrap
 CPP			= c++
-CFLAGS		= -Wall -Werror -Wextra --std=c++98
+CFLAGS		= -Wall -Werror -Wextra -Wshadow --std=c++98
 
 SRCS		= main.cpp	\
 			ClapTrap.cpp	\
 			ScavTrap.cpp	\
-			FragTrap.cpp
+			FragTrap.cpp	\
+			DiamondTrap.cpp
 
 OBJ_DIR	= obj
 OBJS		= $(addprefix $(OBJ_DIR)/, $(SRCS:.cpp=.o))

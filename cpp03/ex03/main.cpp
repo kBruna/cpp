@@ -6,28 +6,32 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 19:39:48 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/22 21:28:14 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/28 01:15:35 by kaoriuehara      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "includes/FragTrap.hpp"
+#include "includes/DiamondTrap.hpp"
 
 int main( void )
 {
-	FragTrap	Fred;
-	FragTrap	Josh;
+	DiamondTrap Josh("Josh");
+	DiamondTrap Fred;
 
-	Josh.setName("Josh");
-	std::cout << "Fred's name: " << Fred.getName() << std::endl;
-	std::cout << "Josh's name: " << Josh.getName() << std::endl;
-	Fred.setName("Fred");
-	Josh = Fred;
-	std::cout << "Fred's name: " << Fred.getName() << std::endl;
-	std::cout << "Josh's name: " << Josh.getName() << std::endl;
-	Josh.setName("Josh");
-	Fred.beRepaired(100);
-	Fred.highFivesGuys();
+	Josh.whoAmI();
+	Josh.printStatus();
+	Josh.attack("Fred");
+	std::cout << std::endl;
+	Fred = Josh;
+	Fred.printStatus();
 	Fred.attack("Josh");
-	Fred.takeDamage(50);
+	std::cout << std::endl;
+	Fred.whoAmI();
+	Fred.printStatus();
+	std::cout << std::endl;
+	DiamondTrap copy(Fred);
+	copy.attack("Josh");
+	copy.whoAmI();
+	copy.printStatus();
+	std::cout << std::endl;
 	return (0);
 }
