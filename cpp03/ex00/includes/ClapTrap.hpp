@@ -31,18 +31,6 @@ class ClapTrap
 		ClapTrap	&operator=( const ClapTrap &other );
 		~ClapTrap();
 
-		//Get
-		std::string		getName( void ) const;
-		unsigned int	getHitPoints( void ) const;
-		unsigned int	getEnergyPoints( void ) const;
-		unsigned int	getAttackDamage( void ) const;
-
-		//Set
-		void	setName( const std::string& name );
-		void	setHitPoints( const unsigned int hit );
-		void	setEnergyPoints( const unsigned int energy );
-		void	setAttackDamage( const unsigned int attack );
-
 		//Member Functions
 		void	attack( const std::string& target );
 		void	takeDamage( unsigned int amount );

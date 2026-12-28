@@ -16,19 +16,18 @@
 
 int	main(void)
 {
-	ClapTrap	Fred;
+	ClapTrap	Fred("Fred");
 	ClapTrap	Josh(Fred);
 
-	std::cout << Fred.getName() << std::endl;
-	std::cout << Josh.getName() << std::endl;
-	Fred.setName("Fred");
-	std::cout << Fred.getName() << std::endl;
-	std::cout << Josh.getName() << std::endl;
 	Fred.attack("Josh");
+	std::cout << std::endl;
 	Josh.takeDamage(2);
+	std::cout << std::endl;
 	Fred.beRepaired(5);
+	std::cout << std::endl;
 	Josh.beRepaired(20);
 	Josh.beRepaired(1);
+	std::cout << std::endl;
 	Fred.takeDamage(10);
 	Fred.beRepaired(1);
 	Fred.beRepaired(1);
@@ -40,8 +39,13 @@ int	main(void)
 	Fred.beRepaired(1);
 	Fred.beRepaired(1);
 	Fred.beRepaired(1);
+	std::cout << std::endl;
 	Josh.attack("Fred");
 	Josh.takeDamage(2);
 	Josh.takeDamage(2);
+	std::cout << std::endl;
+	Fred = Josh;
+	Fred.attack("Josh");
+	Fred.beRepaired(1);
 	return (0);
 }
