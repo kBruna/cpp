@@ -6,7 +6,7 @@
 /*   By: buehara <buehara@student.42sp.org.br>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:39:11 by buehara           #+#    #+#             */
-/*   Updated: 2026/12/20 22:05:49 by buehara          ###   ########.fr       */
+/*   Updated: 2026/12/29 17:11:31 by buehara          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,24 +14,24 @@
 
 ScavTrap::ScavTrap( void ) : ClapTrap()
 {
-	this->setName("ScavTrap");
-	this->setHitPoints(100);
-	this->setEnergyPoints(50);
-	this->setAttackDamage(20);
-	std::cout << this->getName() << " - ScavTrap's constructor called." << std::endl;
+	this->_name = "ScavTrap";
+	this->_hitPoints = 100;
+	this->_energyPoints = 50;
+	this->_attackDamage = 20;
+	std::cout << this->_name << " - ScavTrap's constructor called." << std::endl;
 }
 
 ScavTrap::ScavTrap( std::string name ) : ClapTrap(name)
 {
-	this->setHitPoints(100);
-	this->setEnergyPoints(50);
-	this->setAttackDamage(20);
-	std::cout << this->getName() << " - ScavTrap's constructor called." << std::endl;
+	this->_hitPoints = 100;
+	this->_energyPoints = 50;
+	this->_attackDamage = 20;
+	std::cout << this->_name << " - ScavTrap's constructor called." << std::endl;
 }
 
 ScavTrap::ScavTrap( const ScavTrap &other ) : ClapTrap( other ) 
 {
-	std::cout << this->getName() << " - ScavTrap's copy made." << std::endl;
+	std::cout << this->_name << " - ScavTrap's copy made." << std::endl;
 }
 
 ScavTrap&	ScavTrap::operator=( const ScavTrap &other)
@@ -40,13 +40,13 @@ ScavTrap&	ScavTrap::operator=( const ScavTrap &other)
 	{
 		ClapTrap::operator=(other);
 	}
-	std::cout << this->getName() << " - ScavTrap's copy assignment made." << std::endl;
+	std::cout << this->_name << " - ScavTrap's copy assignment made." << std::endl;
 	return (*this);
 }
 
 ScavTrap::~ScavTrap()
 {
-	std::cout << this->getName() << ", the ScavTrap, was destroyed!" << std::endl;
+	std::cout << this->_name << ", the ScavTrap, was destroyed!" << std::endl;
 };
 
 void	ScavTrap::attack( const std::string& attack )
@@ -54,19 +54,19 @@ void	ScavTrap::attack( const std::string& attack )
 	unsigned int	energy;
 	unsigned int	force;
 
-	energy = this->getEnergyPoints();
-	force = this->getAttackDamage();
+	energy = this->_energyPoints;
+	force = this->_attackDamage;
 	if (energy > 0)
 	{
-		std::cout << this->getName() << ", the ScavTrap, attacks " << attack << ", causing " 
+		std::cout << this->_name << ", the ScavTrap, attacks " << attack << ", causing " 
 			<< force << " points of damage!" << std::endl;
-		this->setEnergyPoints(energy - 1);
+		this->_energyPoints--;
 	}
 	else
-		std::cout << this->getName() << " has no energy points left!" << std::endl;
+		std::cout << this->_name << " has no energy points left!" << std::endl;
 }
 
 void	ScavTrap::guardGate( void )
 {
-	std::cout << this->getName() << " is on GateKeeper Mode!" << std::endl;
+	std::cout << this->_name << " is on GateKeeper Mode!" << std::endl;
 }
