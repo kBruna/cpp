@@ -6,7 +6,7 @@
 /*   By: kaoriuehara <buehara@student.42sp.org.br>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 16:22:17 by kaoriuehara       #+#    #+#             */
-/*   Updated: 2026/12/28 01:20:44 by kaoriuehara      ###   ########.fr       */
+/*   Updated: 2026/12/29 17:37:43 by buehara          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,8 +49,8 @@ DiamondTrap&	DiamondTrap::operator=( const DiamondTrap &other )
 	{
 		this->_name = other._name;
 		ClapTrap::operator=(other);
+		std::cout << this->_name << " copy assigned!" << std::endl;
 	}
-	std::cout << this->_name << " copy assigned!" << std::endl;
 	return (*this);
 }
 
