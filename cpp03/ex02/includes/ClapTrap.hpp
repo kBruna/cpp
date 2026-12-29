@@ -13,7 +13,8 @@
 #ifndef CLAPTRAP_HPP
 # define CLAPTRAP_HPP
 
-#include <string>
+# include <string>
+# include <iostream>
 
 class ClapTrap
 {
@@ -30,18 +31,6 @@ class ClapTrap
 		ClapTrap( const ClapTrap &other );
 		ClapTrap	&operator=( const ClapTrap &other );
 		~ClapTrap();
-
-		//Get
-		std::string		getName( void ) const;
-		unsigned int	getHitPoints( void ) const;
-		unsigned int	getEnergyPoints( void ) const;
-		unsigned int	getAttackDamage( void ) const;
-
-		//Set
-		void	setName( const std::string& name );
-		void	setHitPoints( const unsigned int hit );
-		void	setEnergyPoints( const unsigned int energy );
-		void	setAttackDamage( const unsigned int attack );
 
 		//Member Functions
 		virtual void	attack( const std::string& target );
