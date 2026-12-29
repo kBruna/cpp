@@ -18,6 +18,8 @@
 class ClapTrap
 {
 	private:
+
+	protected:
 		std::string		_name;
 		unsigned int	_hitPoints;
 		unsigned int	_energyPoints;
@@ -30,18 +32,6 @@ class ClapTrap
 		ClapTrap( const ClapTrap &other );
 		ClapTrap	&operator=( const ClapTrap &other );
 		~ClapTrap();
-
-		//Get
-		std::string		getName( void ) const;
-		unsigned int	getHitPoints( void ) const;
-		unsigned int	getEnergyPoints( void ) const;
-		unsigned int	getAttackDamage( void ) const;
-
-		//Set
-		void	setName( const std::string& name );
-		void	setHitPoints( const unsigned int hit );
-		void	setEnergyPoints( const unsigned int energy );
-		void	setAttackDamage( const unsigned int attack );
 
 		//Member Functions
 		virtual void	attack( const std::string& target );

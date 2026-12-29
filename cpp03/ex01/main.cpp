@@ -14,20 +14,15 @@
 
 int main( void )
 {
-	ScavTrap	Fred;
-	ScavTrap	Josh;
+	ScavTrap	Fred("Fred");
+	std::cout << std::endl;
+	ScavTrap	Josh("Josh");
+	std::cout << std::endl;
 
-	Josh.setName("Josh");
-	std::cout << "Fred's name: " << Fred.getName() << std::endl;
-	std::cout << "Josh's name: " << Josh.getName() << std::endl;
-	Fred.setName("Fred");
-	Josh = Fred;
-	std::cout << "Fred's name: " << Fred.getName() << std::endl;
-	std::cout << "Josh's name: " << Josh.getName() << std::endl;
-	Josh.setName("Josh");
 	Fred.beRepaired(100);
 	Fred.guardGate();
 	Fred.attack("Josh");
 	Fred.takeDamage(50);
+	std::cout << std::endl;
 	return (0);
 }
